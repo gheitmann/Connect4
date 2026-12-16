@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="English" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="My ">Connect 4</String>
+    <String id="1">New Game</String>
+    <String id="2">Player</String>
+    <String id="3">wins the game!</String>
+    <String id="4">Nobody wins the game ! Its a draw !</String>
+    <String id="5">Round: </String>
+    <String id="6">GAME OVER</String>
+    <String id="9">Sounds</String>
+    <String id="10">Level: </String>
+    <String id="11">easy</String>
+    <String id="12">medium</String>
+    <String id="13">difficult</String>
+    <String id="20">Player vs. </String>
+    <String id="21">Computer</String>
+    <String id="22">Player</String>
+    <String id="31">What's Connect 4</String>
+    <String id="32">Connect 4 is a game where your object is to get 4 tokens in a row. This could be vertically, horizontal or diagonally.
+
+Gameboard design by Mikael Söderström.
+
+Good luck,
+Mark Koenig 2008 (kroko)</String>
+  </Section>
+</Language>

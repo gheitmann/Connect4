@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="French" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="Mon ">Connect 4</String>
+    <String id="1">Nouvelle partie</String>
+    <String id="2">Joueur</String>
+    <String id="3">gagne la partie !</String>
+    <String id="4">Personne ne gagne ! Tirage au sort !</String>
+    <String id="5">Round: </String>
+    <String id="6">GAME OVER</String>
+    <String id="9">Sons</String>
+    <String id="10">Niveau: </String>
+    <String id="11">facile</String>
+    <String id="12">normal</String>
+    <String id="13">difficile</String>
+    <String id="20">Joueur contre </String>
+    <String id="21">Ordinateur</String>
+    <String id="22">Joueur</String>
+    <String id="31">Qu'est-ce que Connect 4</String>
+    <String id="32">Connect 4 est un jeu dont l'objectif est d'aligner 4 jetons dans une rangée. Et ceci, verticalement, horizontalement ou en diagonale.
+
+Gameboard design par Mikael Söderström.
+
+Bonne chance,
+Mark Koenig 2008 (kroko)</String>
+  </Section>
+</Language>
