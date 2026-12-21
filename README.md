@@ -24,6 +24,7 @@ msbuild Connect4/Connect4.csproj /t:Rebuild /p:Configuration=Release /p:Platform
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.4.1.1: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
 * window 22031969 opens with a 7x6 board and controls in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
 
