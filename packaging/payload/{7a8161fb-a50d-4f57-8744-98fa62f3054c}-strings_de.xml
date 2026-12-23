@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="German" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="Mein ">Vier gewinnt</String>
+    <String id="1">Neues Spiel</String>
+    <String id="2">Spieler</String>
+    <String id="3">gewinnt das Spiel!</String>
+    <String id="4">Unentschieden! Keiner hat gewonnen!</String>
+    <String id="5">Runde: </String>
+    <String id="6">GAME OVER</String>
+    <String id="9">Spielgeräusche</String>
+    <String id="10">Stufe: </String>
+    <String id="11">leicht</String>
+    <String id="12">mittel</String>
+    <String id="13">schwer</String>
+    <String id="20">Spieler vs. </String>
+    <String id="21">Computer</String>
+    <String id="22">Spieler</String>
+    <String id="31">Was ist Vier gewinnt?</String>
+    <String id="32">Vier gewinnt? Müsstest du kennen :P
+Ziel ist es 4 Chips in eine Reihe zu bekommen. Diese kann sowohl vertikal, horizontal als auch diagonal verlaufen.
+
+Design des Spielbretts von Mikael Söderström.
+
+Viel Glück,
+Mark Koenig 2008 (kroko)</String>
+  </Section>
+</Language>
