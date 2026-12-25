@@ -7,8 +7,11 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/Connect4.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
+Ready-made package: `dist/Connect4-0.4.3.0.mpe1` - install it from MediaPortal
+Configuration via *Extensions -> File -> Install package*. The package installs
+only `Plugins\windows\Connect4.dll` and the three language files; the
+`MyConnect4.xml` layout is maintained by the MediaPortal 1.39 skins (Titan,
+DefaultWideHD and the other maintained skins).
 
 ## Building
 
@@ -24,6 +27,8 @@ msbuild Connect4/Connect4.csproj /t:Rebuild /p:Configuration=Release /p:Platform
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.4.3.0: package cleanup - all `%Skin%` files removed; the package ships only
+  the plugin DLL and language files, the skins own `MyConnect4.xml`
 * 0.4.1.1: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
 * window 22031969 opens with a 7x6 board and controls in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
